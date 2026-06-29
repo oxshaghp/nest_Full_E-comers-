@@ -4,10 +4,10 @@ export class AuthResponseDto {
   accessToken: string;
   refreshToken: string;
   user: {
-    id: number;
+    id: string;
     email: string;
     firstName: string;
-    lastName: string;
+    lastName: string | null;
     role: Role;
   };
 }
